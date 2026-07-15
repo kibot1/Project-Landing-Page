@@ -4,22 +4,34 @@
         <meta charset="UTF-8">
         <title>landing page</title>
         <link rel="stylesheet" href="./styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     </head>
 
     <body>
         <div class="header">
-            <p>My Portfolio</p>
+            <div>My Portfolio</div>
+            
+            <div class= "jump-links">
+                <a>Projects</a>
+                <a>Skills</a>
+                <a>Contact</a>
+            </div>
         </div>
 
         <div class="hero">
-            <h1>Sebastian Calzadillas</h1>
-            <p>Full-stack developer</p>
-            <p>Computer Science major at The University of Texas at Austin, Class of '28</p>
-            <img alt="picture of me" width="100px" height="100px">
+            <div class="school-info">Computer Science · UT Austin · Class of '28</div>
+            <h1 class="name">Sebastian Calzadillas</h1>
+            <p class="professional-title">Full-stack developer</p>
         </div>
 
         <div class="projects">
-            <h2>Projects</h2>
+            <div class="section-label">
+                <h2 class="section-title">Projects</h2>
+            </div>
+
             <div class="card">
                 <h3 class="project-title">Recipe Web App</h3>
                 <p class="description">Recipes I love, stripped down to just what you need to make them</p>
